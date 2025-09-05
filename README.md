@@ -1,16 +1,19 @@
-## Hi there 👋
+## 💜 Olá, meu nome é { Eduardo santos}!
 
-<!--
-**santosgon/santosgon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olá, eu me chamo <b>eduardo dos santos</b>, tou cursando no <b>senac, em americana/sp</b>, estudo meio perioldo no <b>heitor penteado</b>.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Minhas Skills
+
+<img src="https://skillicons.dev/icons?i=photoshop" height="50" alt="csharp logo" />
+<img src="https://skillicons.dev/icons?i=html" height="50" alt="csharp logo" />
+<img src="https://skillicons.dev/icons?i=illustrator" height="50" alt= />
+<img src="https://skillicons.dev/icons?i=discord" height="50" alt="csharp logo" />
+<img src="https://skillicons.dev/icons?i=instagram" height="50" alt="csharp logo" />
+<img src="https://skillicons.dev/icons?i=figma" height="50" alt="" />
+<img src="https://skillicons.dev/icons?i=" height="50" alt="csharp logo" />
+<img src="https://skillicons.dev/icons?i=robloxstudio" height="50" alt="csharp logo" />
+<img src="https://skillicons.dev/icons?i=twitter" height="50" alt="csharp logo" />
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=santosgon&show_icons=true&theme=shadow_red)</code>
